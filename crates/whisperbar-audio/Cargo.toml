@@ -1,0 +1,8 @@
+[package]
+name = "whisperbar-audio"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[target.'cfg(target_os = "windows")'.dependencies]
+cpal = "=0.16.0"

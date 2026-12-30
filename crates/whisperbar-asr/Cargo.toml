@@ -1,0 +1,14 @@
+[package]
+name = "whisperbar-asr"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "whisperbar-asr"
+path = "src/main.rs"
+
+[dependencies]
+hound = "=3.5.1"
+whisper-rs = { version = "=0.16.0", default-features = false }
+whisperbar-ipc = { path = "../whisperbar-ipc" }
